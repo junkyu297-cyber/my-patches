@@ -52,3 +52,4 @@ val quieterKeySoundPatch = bytecodePatch(
         )
     }
 }
+
