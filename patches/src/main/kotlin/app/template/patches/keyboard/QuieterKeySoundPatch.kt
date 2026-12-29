@@ -23,6 +23,7 @@ private object PlayKeySoundFingerprint : Fingerprint(
 val quieterKeySoundPatch = bytecodePatch(
     name = "Quieter key sound",
     description = "Lowers the key press volume. Written for Samsung Keyboard 5.9.40.75.",
+    default = false,
 ) {
     execute {
         val method = PlayKeySoundFingerprint.method
